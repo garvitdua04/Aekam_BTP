@@ -1,0 +1,3 @@
+name,nodes,edges,forks,merges,load_ports,turn_nodes,strongly_connected,routes_within_0pct,routes_within_10pct,routes_within_20pct
+v1 (first prototype),176,192,16,16,24,176,True,1.0,1.07,3.17
+v2 (this work),698,772,74,74,72,152,True,2.03,3.69,11.96

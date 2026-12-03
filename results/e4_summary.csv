@@ -1,0 +1,7 @@
+,throughput,throughput,blocked_ticks,blocked_ticks,stops,stops,service_time_during_fault,service_time_during_fault,stall_events,stall_events
+,mean,std,mean,std,mean,std,mean,std,mean,std
+router,,,,,,,,,,
+Dynamic A*,573.2,2.2,2495.0,79.7,1961.2,46.1,118.6,0.4,0.0,0.0
+Joint-GA,561.6,6.8,2088.0,115.3,1629.6,66.9,124.9,1.7,0.4,0.9
+Joint-QiEA,572.6,9.0,2040.6,102.6,1614.4,71.6,119.3,2.2,0.0,0.0
+Static A*,464.6,9.2,15001.0,1182.4,1798.0,72.8,209.3,24.4,59.2,1.3
